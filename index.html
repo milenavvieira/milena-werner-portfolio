@@ -1976,6 +1976,32 @@
             .table-top-title[data-seat="met"], .table-top-title[data-seat="ops"] { background: #e3b39b; }
             .table-top-title[data-seat="fin"] { background: #bcd2e6; }
         }
+        /* ---- Booking (virtual coffee) ---- */
+        .booking { max-width: 1200px; margin: 4rem auto 0; padding: 0 2rem; }
+        .booking-card { background: white; border: 2px solid #7d5c45; border-radius: 20px; box-shadow: 8px 8px 0 #d6b597; padding: 2rem 2.4rem 1.4rem; }
+        .booking-top { display: flex; align-items: center; gap: 2rem; }
+        .booking-art { width: 120px; height: 120px; flex-shrink: 0; }
+        .booking-text h2 { font-size: 2.2rem; margin: 0 0 0.4rem; color: var(--primary-dark); }
+        .booking-text p { margin: 0 0 1rem; color: var(--text-light); font-size: 0.98rem; max-width: 640px; }
+        .booking-meta { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+        .booking-tag { font-family: 'Poppins', sans-serif; font-size: 0.78rem; font-weight: 600; padding: 0.15rem 0.7rem; border-radius: 8px; background: #d6e5c9; color: #3d5a2e; }
+        .booking-cal { margin-top: 1.6rem; border-top: 2px dashed #e2d3bd; padding-top: 1.2rem; }
+        .booking-cal iframe { display: block; width: 100%; height: 640px; border: 0; border-radius: 12px; }
+        .booking-alt { margin: 1rem 0 0; text-align: center; font-size: 0.9rem; color: var(--text-light); }
+        .booking-alt a { color: var(--primary-dark); font-weight: 600; }
+        @media (max-width: 768px) {
+            .booking { padding: 0 1.1rem; margin-top: 3rem; }
+            .booking-card { padding: 1.6rem 1rem 1.2rem; box-shadow: 6px 6px 0 #d6b597; }
+            .booking-top { flex-direction: column; text-align: center; gap: 1rem; }
+            .booking-art { width: 84px; height: 84px; }
+            .booking-text h2 { font-size: 1.8rem; }
+            .booking-meta { justify-content: center; }
+            .booking-cal iframe { height: 760px; }
+        }
+        /* ---- Contact box same width as the coffee box ---- */
+        @media (min-width: 769px) {
+            .contact { max-width: 1136px; width: calc(100% - 4rem); box-sizing: border-box; }
+        }
     </style>
 </head>
 <body class="en">
@@ -2447,6 +2473,36 @@
                 <div class="art-body pt-only" hidden><p>Quando comecei o projeto do Cartão Instantâneo, tinha processadora, fabricante, engenharia, compliance, crédito, comercial e diretoria, todos querendo coisas diferentes ao mesmo tempo.</p><p>E tinham pressa. Muita pressa.</p><p>Inovação disruptiva sempre tem um custo político: todo mundo quer logo. Custa dinheiro esperar, custa oportunidade não sair logo, custa a chance do concorrente chegar primeiro. Mas o projeto era complexo. Mudava muitas coisas. Exigia testes rigorosos.</p><p>Como você entrega rápido sem cair na armadilha do "rápido, porém quebrado"?</p><p>Não corri. Mas também não deixei ninguém esperando no escuro.</p><p>Comitês. Muitos comitês. Semana sim, semana não, todos os stakeholders na mesma sala. Processadora, fabricante, engenharia, compliance, crédito. Cada um via o que o outro estava fazendo, tinha clareza de onde estávamos e por quê. Não era "PM atualizando gente", era "times se atualizando juntos".</p><p>Fiquei próxima das equipes. Jira aberto, testes acontecendo, problemas sendo resolvidos em tempo real. Quando compliance dizia "precisa desse ajuste de fraude", engenharia já estava trabalhando. Quando crédito identificava um risco no onboarding, tínhamos validação no dia seguinte.</p><p>O maior risco era o tempo. O maior medo era fazer errado rápido. Resolvi colocando todos olhando para o mesmo lugar: execução com rigor.</p><p>Começamos com um piloto em 30 lojas. Aprendemos, ajustamos, escalamos. Depois foram mais. E mais. Até chegar a 500 lojas. Sem sustos. Porque não tínhamos silos. Porque ninguém era surpreendido na entrega. Porque facilitação não é dizer sim para tudo. É dizer verdades rápido e construir junto.</p><p>Quando você senta com o time, quando você torna o processo visível, quando você estrutura a comunicação, a pressa deixa de ser inimiga. Vira parceira.</p></div>
                 <div class="art-body en-only" hidden><p>When I started the Instant Card project, the card processor, the manufacturer, engineering, compliance, credit, sales and leadership all wanted different things at the same time.</p><p>And they were in a hurry. A big hurry.</p><p>Disruptive innovation always has a political cost: everyone wants it now. Waiting costs money, a late launch costs opportunity, and it risks the competitor getting there first. But the project was complex. It changed a lot of things. It required rigorous testing.</p><p>How do you deliver fast without falling into the "fast but broken" trap?</p><p>I didn't rush. But I didn't leave anyone waiting in the dark either.</p><p>Committees. Lots of committees. Every other week, all stakeholders in the same room. Processor, manufacturer, engineering, compliance, credit. Everyone saw what the others were doing and had clarity on where we were and why. It wasn't "the PM updating people", it was "teams updating each other".</p><p>I stayed close to the teams. Jira open, tests running, problems solved in real time. When compliance said "we need this fraud adjustment", engineering was already working on it. When credit spotted a risk in onboarding, we had it validated the next day.</p><p>The biggest risk was time. The biggest fear was getting it wrong fast. I solved it by getting everyone to look at the same thing: execution with rigor.</p><p>We started with a pilot in 30 stores. We learned, adjusted, scaled. Then more stores. And more. Until we reached 500 stores. No surprises. Because we had no silos. Because no one was caught off guard at delivery. Because facilitating isn't saying yes to everything. It's telling the truth fast and building together.</p><p>When you sit with the team, when you make the process visible, when you structure communication, urgency stops being the enemy. It becomes a partner.</p></div>
             </article>
+        </div>
+    </section>
+
+    <section class="booking" id="agenda" data-aos="fade-up">
+        <div class="booking-card">
+            <div class="booking-top">
+                <svg class="booking-art" viewBox="0 0 120 120" aria-hidden="true">
+                <circle cx="60" cy="60" r="56" fill="#f1dfbf" stroke="#7d5c45" stroke-width="2.5"/>
+                <path d="M46 34c-4 6 4 9 0 15M60 30c-4 6 4 9 0 15M74 34c-4 6 4 9 0 15" fill="none" stroke="#7d5c45" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M32 56h56v14c0 14-12 24-28 24S32 84 32 70z" fill="#e8706a" stroke="#7d5c45" stroke-width="2.5" stroke-linejoin="round"/>
+                <path d="M88 60h4a9 9 0 0 1 0 18h-6" fill="none" stroke="#7d5c45" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M26 98h68" stroke="#7d5c45" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M44 66c4 4 12 4 16 0" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".7"/>
+            </svg>
+                <div class="booking-text">
+                    <h2 class="pt-only">Vamos tomar um café virtual?</h2>
+                    <h2 class="en-only">Let's grab a virtual coffee?</h2>
+                    <p class="pt-only">Um papo com café sobre produto, pagamentos, carreira, vida, viagens e maternidade. Escolha o horário que funcionar para você, e o link do Meet chega no seu e-mail de confirmação. Te espero lá!</p>
+                    <p class="en-only">A chat over coffee about product, payments, career, life, travel and motherhood. Pick a time that works for you, and the Meet link will be in your confirmation email. Looking forward to it!</p>
+                    <div class="booking-meta">
+                        <span class="booking-tag">45 min</span>
+                        <span class="booking-tag">Google Meet</span>
+                    </div>
+                </div>
+            </div>
+            <div class="booking-cal">
+                <iframe src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1C97V--Uc4s79_38ozOryG4Z2Bpfe13xKaxZSkdiMH-QfPPBtKBXmLmkwrlyTpB9Dvn6uIutlG?gv=true" title="Agenda / Calendar" loading="lazy"></iframe>
+            </div>
+            <p class="booking-alt pt-only">Se preferir, <a href="https://calendar.app.google/QMniLF5fDBs9gXRN7" target="_blank" rel="noopener">abra o calendário em uma nova guia →</a></p>
+            <p class="booking-alt en-only">If you prefer, <a href="https://calendar.app.google/QMniLF5fDBs9gXRN7" target="_blank" rel="noopener">open the calendar in a new tab →</a></p>
         </div>
     </section>
 
