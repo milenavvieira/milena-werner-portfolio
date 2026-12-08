@@ -2012,6 +2012,8 @@
         @media (min-width: 769px) {
             .contact { max-width: 1136px; width: calc(100% - 4rem); box-sizing: border-box; }
         }
+        .see-more-btn span { display: inline; }
+        body.en .see-more-btn .pt-only, body:not(.en) .see-more-btn .en-only { display: none; }
     </style>
 </head>
 <body class="en">
@@ -2094,7 +2096,7 @@
                 </div>
                 <p class="result-description pt-only">+ R$4M (~U$800k)/mês em redução de custos. Clientes saem com cartão pronto para usar.</p>
                 <p class="result-description en-only">+ U$800k (~R$4M)/month cost reduction. Customers leave with card ready to use.</p>
-                <span class="see-more-btn" onclick="openModal('modal1')" class="en-only">See more →</span>
+                <span class="see-more-btn" onclick="openModal('modal1')"><span class="pt-only">Ver mais →</span><span class="en-only">See more →</span></span>
             </div>
 
             <div class="result-card" data-aos="fade-up" data-aos-delay="100">
@@ -2106,7 +2108,7 @@
                 </div>
                 <p class="result-description pt-only">Economia mensal, 400k+ migrados do físico para digital, redução do ciclo de faturamento 16→7 dias</p>
                 <p class="result-description en-only">Monthly cost reduction, 400k+ migrated from physical to digital, billing cycle reduction 16→7 days</p>
-                <span class="see-more-btn" onclick="openModal('modal2')" class="en-only">See more →</span>
+                <span class="see-more-btn" onclick="openModal('modal2')"><span class="pt-only">Ver mais →</span><span class="en-only">See more →</span></span>
             </div>
 
             <div class="result-card" data-aos="fade-up" data-aos-delay="200">
@@ -2122,7 +2124,7 @@
                 </div>
                 <p class="result-description pt-only">Desenvolvi e escalei de 20% para 100%. Incluído nas metas oficiais de sustentabilidade.</p>
                 <p class="result-description en-only">Developed and scaled from 20% to 100%. Included in official sustainability goals.</p>
-                <span class="see-more-btn" onclick="openModal('modal3')" class="en-only">See more →</span>
+                <span class="see-more-btn" onclick="openModal('modal3')"><span class="pt-only">Ver mais →</span><span class="en-only">See more →</span></span>
             </div>
         </div>
     </section>
@@ -2130,16 +2132,33 @@
     <div id="modal1" class="modal">
         <div class="modal-content">
             <span class="close-modal" onclick="closeModal('modal1')">&times;</span>
+            <h2 class="pt-only">Cartão Instantâneo</h2>
             <h2 class="en-only">Instant Card</h2>
 
-            <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">The Problem</h3>
-            <p class="en-only">Customer requested card in store but received it at home in 10-15 days. They lost the sales momentum window, deliveries failed, and customers didn't transact.</p>
+            <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">O problema</h3>
+            <p class="pt-only">O cliente pedia o cartão na loja, mas recebia em casa em 10 a 15 dias. O momento da compra se perdia, entregas falhavam e muitos clientes recebiam o cartão e nunca transacionavam.</p>
+            <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">The problem</h3>
+            <p class="en-only">Customers requested the card in store but received it at home 10 to 15 days later. The purchase moment was lost, deliveries failed and many customers got the card but never used it.</p>
 
+            <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">Para quem</h3>
+            <p class="pt-only">Clientes que pediam o cartão Renner nas lojas físicas e os times de vendas que ofereciam o cartão no caixa.</p>
+            <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">Who it was for</h3>
+            <p class="en-only">Customers applying for the Renner card in physical stores, and the sales teams offering it at checkout.</p>
+
+            <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">O que fiz</h3>
+            <p class="pt-only">Validei o problema com dados de entrega e ativação. Com a processadora, desenhei o cartão "no name" pré-fabricado, lacrado na loja e vinculado ao cliente no onboarding. Conduzi ponta a ponta: negociação com processadora e fabricantes, redesenho do onboarding, validação de fraude e compliance, fluxo com crédito e treinamento das lojas. Piloto em 30 lojas e rollout para mais de 500.</p>
             <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">What I did</h3>
-            <p class="en-only">Drove end-to-end: negotiations with card processor, manufacturers, tech teams, onboarding redesign, fraud/compliance validation, credit team workflow, sales training, piloted in 30 stores, rolled out to +500 stores.</p>
+            <p class="en-only">I validated the problem with delivery and activation data. With the card processor, I designed a pre-made "no name" card, sealed in store and linked to the customer during onboarding. I led it end to end: negotiations with the processor and manufacturers, onboarding redesign, fraud and compliance validation, the credit flow and store training. Pilot in 30 stores, then rollout to 500+.</p>
 
-            <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">Impact</h3>
-            <p class="en-only">+40% approval volume, U$800k/month reduction in delivery costs, customer leaves with ready-to-use card.</p>
+            <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">Resultados</h3>
+            <p class="pt-only">+40% de ativação (primeira transação após o desbloqueio). Redução de R$ 4 milhões/mês (~US$ 800 mil) em entregas e acionamentos da central. O cliente sai da loja com o cartão pronto para usar.</p>
+            <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">Results</h3>
+            <p class="en-only">+40% card activation (first transaction after unlock). R$4M/month (~US$800k) cost reduction in delivery and call-center contacts. Customers leave the store with a ready-to-use card.</p>
+
+            <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">O que aprendi</h3>
+            <p class="pt-only">Em projetos com muitas frentes e temas técnicos complexos, coordenação é parte do produto: comitês frequentes, com todos na mesma sala, evitam surpresas na entrega.</p>
+            <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">What I learned</h3>
+            <p class="en-only">In projects with many fronts and complex technical topics, coordination is part of the product: frequent committees with everyone in the same room prevent surprises at delivery.</p>
         </div>
     </div>
 
@@ -2151,21 +2170,28 @@
 
             <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">O problema</h3>
             <p class="pt-only">Fatura física exigia 2 gráficas, custo alto de impressão e entrega, questão de sustentabilidade. Recebíamos acionamentos judiciais por falta de clareza nas cobranças.</p>
-
-            <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">O que fiz</h3>
-            <p class="pt-only">Validei com Jurídico que não era obrigatório físico. Estudei com UX, criei grupos teste, melhorei canais (WhatsApp, loja, app), apresentei em diretoria. Montei força-tarefa com juridico, compliance, atendimento, tecnologia para estruturar o processo de pesquisa e validação.</p>
-
-            <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">Impacto</h3>
-            <p class="pt-only">+400k clientes migrados, redução de R$ 500k/mês, ciclo de fatura reduzido de 16 para 7 dias, acionamentos judiciais reduzidos em R$ 300k/mês.</p>
-
-            <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">The Problem</h3>
+            <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">The problem</h3>
             <p class="en-only">Physical invoices required 2 printing facilities, high printing and delivery costs, sustainability concerns. We received legal claims due to lack of clarity in billing.</p>
 
+            <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">Para quem</h3>
+            <p class="pt-only">Clientes que ainda recebiam a fatura em papel (uma base menor, mas cara de manter) e os times de atendimento e cobrança.</p>
+            <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">Who it was for</h3>
+            <p class="en-only">Customers still receiving paper statements (a smaller base, but expensive to keep) and the customer service and collections teams.</p>
+
+            <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">O que fiz</h3>
+            <p class="pt-only">Validei com Jurídico que não era obrigatório físico. Estudei com UX, criei grupos teste, melhorei canais (WhatsApp, loja, app), apresentei em diretoria. Montei força-tarefa com jurídico, compliance, atendimento, tecnologia para estruturar o processo de pesquisa e validação.</p>
             <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">What I did</h3>
             <p class="en-only">Validated with Legal that physical wasn't mandatory. Researched with UX, created test groups, improved channels (WhatsApp, store, app), presented to board. Set up cross-functional team with Legal, Compliance, Customer Service, Technology to structure research and validation process.</p>
 
-            <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">Impact</h3>
+            <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">Resultados</h3>
+            <p class="pt-only">+400k clientes migrados, redução de R$ 500k/mês, ciclo de fatura reduzido de 16 para 7 dias, acionamentos judiciais reduzidos em R$ 300k/mês.</p>
+            <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">Results</h3>
             <p class="en-only">+400k customers migrated, R$500k/month (~U$100k) cost reduction, invoice cycle reduced from 16 to 7 days, legal claims reduced by R$300k/month (~U$60k).</p>
+
+            <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">O que aprendi</h3>
+            <p class="pt-only">Um estudo bem feito te leva longe: dados, UX e grupos teste transformam uma crença ("vai chover reclamação") em uma decisão segura.</p>
+            <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">What I learned</h3>
+            <p class="en-only">A well-run study takes you far: data, UX and test groups turn a belief ("complaints will pour in") into a safe decision.</p>
         </div>
     </div>
 
@@ -2175,23 +2201,30 @@
             <h2 class="pt-only">Cartão Sustentável (Ecocard)</h2>
             <h2 class="en-only">Sustainable Card (Ecocard)</h2>
 
-            <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">A oportunidade</h3>
+            <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">O problema</h3>
             <p class="pt-only">Nenhum varejista grande tinha ecocard. Tema estava em alta. Tema de sustentabilidade na Renner ainda não tinha meta formal, mas sabia que chegaria rápido.</p>
+            <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">The problem</h3>
+            <p class="en-only">No major retailer had an ecocard. Sustainability was trending. Renner didn't have formal sustainability targets yet, but I knew they would come fast.</p>
+
+            <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">Para quem</h3>
+            <p class="pt-only">Clientes das lojas com selo sustentável e a própria Renner, que ainda não tinha metas de sustentabilidade.</p>
+            <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">Who it was for</h3>
+            <p class="en-only">Customers of stores with a sustainability seal, and Renner itself, which had no sustainability targets yet.</p>
 
             <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">O que fiz</h3>
             <p class="pt-only">Pesquisei mercado, falei com embossadora, conversei com lojas com selo sustentável. Comecei com 20% das emissões nessas lojas. Parametrizei tudo desde o início para escala futura, deixando o produto modular e pronto para crescer.</p>
-
-            <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">Impacto</h3>
-            <p class="pt-only">Um ano depois, quando metas de sustentabilidade chegaram, escalei de 20% para 100% ajustando apenas um parâmetro. Sem desenvolvimento novo. Incluído nas metas oficiais de sustentabilidade da Renner.</p>
-
-            <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">The Opportunity</h3>
-            <p class="en-only">No major retailer had an ecocard. Sustainability was trending. Renner didn't have formal sustainability targets yet, but I knew they would come fast.</p>
-
             <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">What I did</h3>
             <p class="en-only">Researched the market, talked with the card embosser, conversed with sustainable-certified stores. Started with 20% of emissions in those stores. Parameterized everything from the start for future scale, leaving the product modular and ready to grow.</p>
 
-            <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">Impact</h3>
+            <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">Resultados</h3>
+            <p class="pt-only">Um ano depois, quando metas de sustentabilidade chegaram, escalei de 20% para 100% ajustando apenas um parâmetro. Sem desenvolvimento novo. Incluído nas metas oficiais de sustentabilidade da Renner.</p>
+            <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">Results</h3>
             <p class="en-only">One year later, when sustainability targets arrived, I scaled from 20% to 100% by adjusting a single parameter. No new development. Now included in Renner's official sustainability goals.</p>
+
+            <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">O que aprendi</h3>
+            <p class="pt-only">Antecipe tendências: construir parametrizado desde o início fez a escala de 20% para 100% virar um ajuste de parâmetro, sem correria.</p>
+            <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">What I learned</h3>
+            <p class="en-only">Anticipate trends: building it parameterized from day one turned scaling from 20% to 100% into a parameter change, with no rush.</p>
         </div>
     </div>
 
