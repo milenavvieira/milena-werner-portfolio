@@ -2014,6 +2014,13 @@
         }
         .see-more-btn span { display: inline; }
         body.en .see-more-btn .pt-only, body:not(.en) .see-more-btn .en-only { display: none; }
+        .xp-card ul li { margin-bottom: 0.7rem; }
+        .xp-card ul li:last-child { margin-bottom: 0; }
+        .result-number span { display: inline; }
+        body.en .result-number .pt-only, body:not(.en) .result-number .en-only { display: none; }
+        .segments-list li span { display: inline; }
+        body.en .segments-list .pt-only, body:not(.en) .segments-list .en-only { display: none; }
+        .presence-text { color: var(--text-light); font-size: 0.98rem; margin: -1rem 0 1.8rem; max-width: 640px; }
     </style>
 </head>
 <body class="en">
@@ -2049,14 +2056,16 @@
             <p class="tagline pt-only">Facilito produtos complexos ao conectar regulação, negócio, operações e tecnologia.</p>
             <p class="tagline en-only">I facilitate complex products by connecting regulation, business, operations and technology.</p>
 
-            <p class="pt-only">Senior Product Manager com 13+ anos de experiência em cartões de crédito, pagamentos, empréstimos e open finance em grandes instituições financeiras e fintechs de varejo. Histórico comprovado na liderança de projetos de transformação digital e na condução de times durante todo o ciclo de vida do produto.</p>
+            <p class="pt-only">Senior Product Manager com 13+ anos de experiência em cartões de crédito, pagamentos, empréstimos e open finance em grandes instituições financeiras e fintechs de varejo.</p>
+            <p class="pt-only">Na Realize, fintech da Lojas Renner (uma das maiores varejistas de moda do Brasil), liderei 5 produtos financeiros para mais de 20 milhões de clientes: dobrei a ativação do cartão, reduzi R$ 4,5 milhões/mês em custos e lancei o primeiro cartão sustentável do varejo.</p>
 
-            <p class="en-only">Senior Product Manager with 13+ years of experience in credit cards, payments, loans, and open finance within major financial institutions and retail fintechs. Proven track record leading digital transformation projects and guiding teams through the full product lifecycle.</p>
+            <p class="en-only">Senior Product Manager with 13+ years of experience in credit cards, payments, loans, and open finance within major financial institutions and retail fintechs.</p>
+            <p class="en-only">At Realize, the fintech of Lojas Renner (one of Brazil's largest fashion retailers), I led 5 financial products for 20M+ customers: doubled card activation, cut US$900k (R$4.5M)/month in costs and launched retail's first sustainable card.</p>
 
             <div class="open-to-work">
                 <span class="pulse-dot"></span>
-                <span class="pt-only">Aberto a posições - Brasil e exterior</span>
-                <span class="en-only">Open to positions - Brazil and abroad</span>
+                <span class="pt-only">Aberta a oportunidades - Brasil e exterior</span>
+                <span class="en-only">Open to opportunities - Brazil and abroad</span>
             </div>
 
             <div class="hero-cta">
@@ -2088,14 +2097,14 @@
                 <div class="result-title pt-only">Cartão Instantâneo</div>
                 <div class="result-title en-only">Instant Card</div>
                 <div class="result-header">
-                    <div class="result-number">↑ 40%</div>
+                    <div class="result-number">40% → 80%</div>
                     <div class="result-meta">
-                        <p class="result-subtitle pt-only">Aumento de ativações (primeira transação pós-desbloqueio)</p>
-                        <p class="result-subtitle en-only">Card activations (first transaction after unlock)</p>
+                        <p class="result-subtitle pt-only">Ativação do cartão (o dobro)</p>
+                        <p class="result-subtitle en-only">Card activation (doubled)</p>
                     </div>
                 </div>
-                <p class="result-description pt-only">+ R$4M (~U$800k)/mês em redução de custos. Clientes saem com cartão pronto para usar.</p>
-                <p class="result-description en-only">+ U$800k (~R$4M)/month cost reduction. Customers leave with card ready to use.</p>
+                <p class="result-description pt-only">R$ 4M (~US$ 800k)/mês em redução de custos. Clientes saem com cartão pronto para usar.</p>
+                <p class="result-description en-only">US$800k (R$4M)/month in cost reduction. Customers leave with card ready to use.</p>
                 <span class="see-more-btn" onclick="openModal('modal1')"><span class="pt-only">Ver mais →</span><span class="en-only">See more →</span></span>
             </div>
 
@@ -2104,10 +2113,10 @@
                 <div class="result-title pt-only">Fatura Digital</div>
                 <div class="result-title en-only">Digital Invoice</div>
                 <div class="result-header">
-                    <div class="result-number">↓ U$~100k (R$500k)</div>
+                    <div class="result-number"><span class="pt-only">↓ R$ 500k</span><span class="en-only">↓ US$100k</span></div>
                 </div>
-                <p class="result-description pt-only">Economia mensal, 400k+ migrados do físico para digital, redução do ciclo de faturamento 16→7 dias</p>
-                <p class="result-description en-only">Monthly cost reduction, 400k+ migrated from physical to digital, billing cycle reduction 16→7 days</p>
+                <p class="result-description pt-only">Economia mensal. 400 mil clientes (100% da fatura em papel) migrados para o digital. Fechamento até o vencimento: de 16 para 7 dias.</p>
+                <p class="result-description en-only">Monthly savings. 400k customers (100% of paper statements) moved to digital. Closing to due date: from 16 to 7 days.</p>
                 <span class="see-more-btn" onclick="openModal('modal2')"><span class="pt-only">Ver mais →</span><span class="en-only">See more →</span></span>
             </div>
 
@@ -2118,12 +2127,12 @@
                 <div class="result-header" style="justify-content: center; align-items: center;">
                     <div class="result-number">100%</div>
                     <div class="result-meta" style="margin-top: 0.5rem;">
-                        <p class="result-subtitle pt-only">Emissão de eco card</p>
-                        <p class="result-subtitle en-only">Eco card emission</p>
+                        <p class="result-subtitle pt-only">Dos cartões emitidos são sustentáveis</p>
+                        <p class="result-subtitle en-only">Of cards issued are sustainable</p>
                     </div>
                 </div>
-                <p class="result-description pt-only">Desenvolvi e escalei de 20% para 100%. Incluído nas metas oficiais de sustentabilidade.</p>
-                <p class="result-description en-only">Developed and scaled from 20% to 100%. Included in official sustainability goals.</p>
+                <p class="result-description pt-only">Primeiro do varejo. De 4 para 500+ lojas, ~200 mil cartões/mês, com 36% menos CO₂ na fabricação.</p>
+                <p class="result-description en-only">First in retail. From 4 to 500+ stores, ~200k cards/month, with 36% less CO₂ in manufacturing.</p>
                 <span class="see-more-btn" onclick="openModal('modal3')"><span class="pt-only">Ver mais →</span><span class="en-only">See more →</span></span>
             </div>
         </div>
@@ -2136,29 +2145,31 @@
             <h2 class="en-only">Instant Card</h2>
 
             <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">O problema</h3>
-            <p class="pt-only">O cliente pedia o cartão na loja, mas recebia em casa em 10 a 15 dias. O momento da compra se perdia, entregas falhavam e muitos clientes recebiam o cartão e nunca transacionavam.</p>
+            <p class="pt-only">O cartão pedido na loja chegava em casa em 10 a 15 dias. O cliente perdia o interesse e muitos nunca usavam o cartão.</p>
             <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">The problem</h3>
-            <p class="en-only">Customers requested the card in store but received it at home 10 to 15 days later. The purchase moment was lost, deliveries failed and many customers got the card but never used it.</p>
+            <p class="en-only">Cards requested in store arrived at home 10 to 15 days later. Customers lost interest and many never used the card.</p>
 
             <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">Para quem</h3>
-            <p class="pt-only">Clientes que pediam o cartão Renner nas lojas físicas e os times de vendas que ofereciam o cartão no caixa.</p>
+            <p class="pt-only">Clientes que pediam o cartão Renner nas lojas físicas.</p>
             <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">Who it was for</h3>
-            <p class="en-only">Customers applying for the Renner card in physical stores, and the sales teams offering it at checkout.</p>
+            <p class="en-only">Customers applying for the Renner card in physical stores.</p>
 
             <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">O que fiz</h3>
-            <p class="pt-only">Validei o problema com dados de entrega e ativação. Com a processadora, desenhei o cartão "no name" pré-fabricado, lacrado na loja e vinculado ao cliente no onboarding. Conduzi ponta a ponta: negociação com processadora e fabricantes, redesenho do onboarding, validação de fraude e compliance, fluxo com crédito e treinamento das lojas. Piloto em 30 lojas e rollout para mais de 500.</p>
+            <p class="pt-only"><strong>Estratégia:</strong> em vez de acelerar a entrega, mudei onde o cartão chega. Com a processadora, criamos um cartão "no name" entregue lacrado na loja e vinculado ao cliente no onboarding. Piloto em 30 lojas, depois mais de 500.</p>
+            <p class="pt-only"><strong>Execução:</strong> conduzi fornecedores, onboarding, fraude, compliance e crédito, com um comitê quinzenal reunindo todas as áreas.</p>
             <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">What I did</h3>
-            <p class="en-only">I validated the problem with delivery and activation data. With the card processor, I designed a pre-made "no name" card, sealed in store and linked to the customer during onboarding. I led it end to end: negotiations with the processor and manufacturers, onboarding redesign, fraud and compliance validation, the credit flow and store training. Pilot in 30 stores, then rollout to 500+.</p>
+            <p class="en-only"><strong>Strategy:</strong> instead of speeding up delivery, I changed where the card arrives. With the processor, we created a "no name" card handed over sealed in store and linked to the customer at onboarding. Pilot in 30 stores, then 500+.</p>
+            <p class="en-only"><strong>Execution:</strong> I led suppliers, onboarding, fraud, compliance and credit, with a biweekly committee bringing all areas together.</p>
 
             <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">Resultados</h3>
-            <p class="pt-only">+40% de ativação (primeira transação após o desbloqueio). Redução de R$ 4 milhões/mês (~US$ 800 mil) em entregas e acionamentos da central. O cliente sai da loja com o cartão pronto para usar.</p>
+            <p class="pt-only">Ativação de 40% para 80% (o dobro) e R$ 4M/mês (~US$ 800k) a menos em entrega e central. O cliente sai da loja com o cartão pronto para usar.</p>
             <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">Results</h3>
-            <p class="en-only">+40% card activation (first transaction after unlock). R$4M/month (~US$800k) cost reduction in delivery and call-center contacts. Customers leave the store with a ready-to-use card.</p>
+            <p class="en-only">Activation went from 40% to 80% (doubled) and US$800k (R$4M)/month less in delivery and call-center costs. Customers leave the store ready to use the card.</p>
 
             <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">O que aprendi</h3>
-            <p class="pt-only">Em projetos com muitas frentes e temas técnicos complexos, coordenação é parte do produto: comitês frequentes, com todos na mesma sala, evitam surpresas na entrega.</p>
+            <p class="pt-only">Com muitas frentes técnicas, coordenação é parte do produto.</p>
             <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">What I learned</h3>
-            <p class="en-only">In projects with many fronts and complex technical topics, coordination is part of the product: frequent committees with everyone in the same room prevent surprises at delivery.</p>
+            <p class="en-only">With many technical fronts, coordination is part of the product.</p>
         </div>
     </div>
 
@@ -2169,29 +2180,31 @@
             <h2 class="en-only">100% Digital Invoice</h2>
 
             <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">O problema</h3>
-            <p class="pt-only">Fatura física exigia 2 gráficas, custo alto de impressão e entrega, questão de sustentabilidade. Recebíamos acionamentos judiciais por falta de clareza nas cobranças.</p>
+            <p class="pt-only">400 mil clientes, de uma base de 2 milhões, ainda recebiam a fatura em papel. Isso exigia 2 gráficas e custava cerca de R$ 500 mil por mês em impressão e entrega. E havia a crença de que, sem papel, o cliente deixaria de pagar.</p>
             <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">The problem</h3>
-            <p class="en-only">Physical invoices required 2 printing facilities, high printing and delivery costs, sustainability concerns. We received legal claims due to lack of clarity in billing.</p>
+            <p class="en-only">400k customers, out of a 2M base, still received paper statements. That required 2 printing companies and cost about R$500k a month in printing and delivery. And there was a belief that without paper, customers would stop paying.</p>
 
             <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">Para quem</h3>
-            <p class="pt-only">Clientes que ainda recebiam a fatura em papel (uma base menor, mas cara de manter) e os times de atendimento e cobrança.</p>
+            <p class="pt-only">Os 400 mil clientes com fatura física e os times de atendimento e cobrança.</p>
             <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">Who it was for</h3>
-            <p class="en-only">Customers still receiving paper statements (a smaller base, but expensive to keep) and the customer service and collections teams.</p>
+            <p class="en-only">The 400k customers on paper statements, and the customer service and collections teams.</p>
 
             <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">O que fiz</h3>
-            <p class="pt-only">Validei com Jurídico que não era obrigatório físico. Estudei com UX, criei grupos teste, melhorei canais (WhatsApp, loja, app), apresentei em diretoria. Montei força-tarefa com jurídico, compliance, atendimento, tecnologia para estruturar o processo de pesquisa e validação.</p>
+            <p class="pt-only"><strong>Estratégia:</strong> antes de mudar, validei o risco. Confirmei com o Jurídico que o papel não era obrigatório, entendi com UX por que o cliente preferiria o digital e testei com grupos de controle o impacto no pagamento e nas reclamações.</p>
+            <p class="pt-only"><strong>Execução:</strong> reforcei os canais alternativos (WhatsApp, app e loja), defendi a proposta na diretoria e conduzi a migração com scripts para o atendimento.</p>
             <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">What I did</h3>
-            <p class="en-only">Validated with Legal that physical wasn't mandatory. Researched with UX, created test groups, improved channels (WhatsApp, store, app), presented to board. Set up cross-functional team with Legal, Compliance, Customer Service, Technology to structure research and validation process.</p>
+            <p class="en-only"><strong>Strategy:</strong> before changing anything, I validated the risk. I confirmed with Legal that paper wasn't mandatory, learned with UX why customers would prefer digital, and ran control-group tests on payments and complaints.</p>
+            <p class="en-only"><strong>Execution:</strong> I strengthened alternative channels (WhatsApp, app and stores), made the case to the board and led the migration with scripts for customer service.</p>
 
             <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">Resultados</h3>
-            <p class="pt-only">+400k clientes migrados, redução de R$ 500k/mês, ciclo de fatura reduzido de 16 para 7 dias, acionamentos judiciais reduzidos em R$ 300k/mês.</p>
+            <p class="pt-only">100% da base em papel (400 mil clientes) migrada para o digital, R$ 500 mil/mês economizados e o prazo entre o fechamento e o vencimento da fatura caiu de 16 para 7 dias.</p>
             <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">Results</h3>
-            <p class="en-only">+400k customers migrated, R$500k/month (~U$100k) cost reduction, invoice cycle reduced from 16 to 7 days, legal claims reduced by R$300k/month (~U$60k).</p>
+            <p class="en-only">100% of the paper base (400k customers) moved to digital, US$100k (R$500k)/month saved, and the time between statement closing and due date dropped from 16 to 7 days.</p>
 
             <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">O que aprendi</h3>
-            <p class="pt-only">Um estudo bem feito te leva longe: dados, UX e grupos teste transformam uma crença ("vai chover reclamação") em uma decisão segura.</p>
+            <p class="pt-only">Dados e testes transformam uma crença ("vai chover reclamação") em uma decisão segura.</p>
             <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">What I learned</h3>
-            <p class="en-only">A well-run study takes you far: data, UX and test groups turn a belief ("complaints will pour in") into a safe decision.</p>
+            <p class="en-only">Data and tests turn a belief ("complaints will pour in") into a safe decision.</p>
         </div>
     </div>
 
@@ -2202,29 +2215,31 @@
             <h2 class="en-only">Sustainable Card (Ecocard)</h2>
 
             <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">O problema</h3>
-            <p class="pt-only">Nenhum varejista grande tinha ecocard. Tema estava em alta. Tema de sustentabilidade na Renner ainda não tinha meta formal, mas sabia que chegaria rápido.</p>
+            <p class="pt-only">Nenhum grande varejista tinha um cartão sustentável. A Renner ainda não tinha metas formais de sustentabilidade, mas o tema crescia rápido.</p>
             <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">The problem</h3>
-            <p class="en-only">No major retailer had an ecocard. Sustainability was trending. Renner didn't have formal sustainability targets yet, but I knew they would come fast.</p>
+            <p class="en-only">No major retailer had a sustainable card. Renner had no formal sustainability targets yet, but the topic was growing fast.</p>
 
             <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">Para quem</h3>
-            <p class="pt-only">Clientes das lojas com selo sustentável e a própria Renner, que ainda não tinha metas de sustentabilidade.</p>
+            <p class="pt-only">Clientes das lojas Renner e a própria empresa, que logo precisaria cumprir metas de sustentabilidade.</p>
             <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">Who it was for</h3>
-            <p class="en-only">Customers of stores with a sustainability seal, and Renner itself, which had no sustainability targets yet.</p>
+            <p class="en-only">Renner store customers, and the company itself, which would soon need to meet sustainability targets.</p>
 
             <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">O que fiz</h3>
-            <p class="pt-only">Pesquisei mercado, falei com embossadora, conversei com lojas com selo sustentável. Comecei com 20% das emissões nessas lojas. Parametrizei tudo desde o início para escala futura, deixando o produto modular e pronto para crescer.</p>
+            <p class="pt-only"><strong>Estratégia:</strong> comecei pequeno, em 4 lojas com certificação LEED, onde o tema já fazia sentido para o cliente, e construí o produto parametrizado desde o início para crescer sem desenvolvimento novo.</p>
+            <p class="pt-only"><strong>Execução:</strong> pesquisei o mercado, desenvolvi o cartão com a embossadora e fui expandindo conforme a diretoria aprovava cada nova etapa.</p>
             <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">What I did</h3>
-            <p class="en-only">Researched the market, talked with the card embosser, conversed with sustainable-certified stores. Started with 20% of emissions in those stores. Parameterized everything from the start for future scale, leaving the product modular and ready to grow.</p>
+            <p class="en-only"><strong>Strategy:</strong> I started small, in 4 LEED-certified stores where the topic already made sense to customers, and built the product parameterized from day one so it could grow with no new development.</p>
+            <p class="en-only"><strong>Execution:</strong> I researched the market, developed the card with the manufacturer and expanded it as leadership approved each new stage.</p>
 
             <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">Resultados</h3>
-            <p class="pt-only">Um ano depois, quando metas de sustentabilidade chegaram, escalei de 20% para 100% ajustando apenas um parâmetro. Sem desenvolvimento novo. Incluído nas metas oficiais de sustentabilidade da Renner.</p>
+            <p class="pt-only">Primeiro cartão sustentável do varejo. De 4 para mais de 500 lojas, com 100% das emissões e reemissões: cerca de 200 mil cartões por mês. Na fabricação, 36% menos CO₂, 50% menos energia e 75% menos água, com custo só cerca de 5% maior.</p>
             <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">Results</h3>
-            <p class="en-only">One year later, when sustainability targets arrived, I scaled from 20% to 100% by adjusting a single parameter. No new development. Now included in Renner's official sustainability goals.</p>
+            <p class="en-only">The first sustainable card in retail. From 4 to 500+ stores, covering 100% of new and reissued cards: about 200k cards a month. In manufacturing, 36% less CO₂, 50% less energy and 75% less water, at only about 5% higher cost.</p>
 
             <h3 class="pt-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">O que aprendi</h3>
-            <p class="pt-only">Antecipe tendências: construir parametrizado desde o início fez a escala de 20% para 100% virar um ajuste de parâmetro, sem correria.</p>
+            <p class="pt-only">Construir para escalar desde o começo deixa o produto pronto quando a demanda chega.</p>
             <h3 class="en-only" style="color: var(--primary-dark); margin-top: 1.5rem; margin-bottom: 0.8rem; font-weight: 600;">What I learned</h3>
-            <p class="en-only">Anticipate trends: building it parameterized from day one turned scaling from 20% to 100% into a parameter change, with no rush.</p>
+            <p class="en-only">Building to scale from the start means the product is ready when demand arrives.</p>
         </div>
     </div>
 
@@ -2240,7 +2255,7 @@
                 <div class="how-i-think">
                     <h3 class="pt-only">💭 Como Penso Produto</h3>
                     <h3 class="en-only">💭 How I Think About Product</h3>
-                    <p class="pt-only">Começo sempre pela descoberta. Transformo constraints em oportunidades. A melhor solução é aquela que funciona para o cliente, operação e regulador simultaneamente.</p>
+                    <p class="pt-only">Começo sempre pela descoberta. Transformo restrições em oportunidades. A melhor solução é aquela que funciona para o cliente, operação e regulador simultaneamente.</p>
                     <p class="en-only">I always start with discovery. I turn constraints into opportunities. The best solution is one that works simultaneously for customer, operations, and the regulator.</p>
                 </div>
             </div>
@@ -2249,18 +2264,16 @@
                 <h3 class="pt-only">🎯 Segmentos Onde Atuei</h3>
                 <h3 class="en-only">🎯 Segments I've Worked In</h3>
                 <ul class="segments-list">
-                    <li>Credit Cards & Payments</li>
-                    <li>Digital Payments & Wallets</li>
-                    <li>Open Finance</li>
-                    <li>Loans & Lending</li>
-                    <li>Regulatory Compliance</li>
-                    <li>Digital Banking</li>
-                    <li>Operations & Fintech</li>
-                    <li>Customer Onboarding</li>
-                    <li>Core Banking Systems</li>
-                    <li>Card Issuance</li>
-                    <li>Digital Documentation</li>
-                    <li>Sustainability & ESG</li>
+                    <li><span class="pt-only">Cartões de crédito</span><span class="en-only">Credit Cards</span></li>
+                    <li><span class="pt-only">Pagamentos</span><span class="en-only">Payments</span></li>
+                    <li><span class="pt-only">Private label</span><span class="en-only">Private Label</span></li>
+                    <li><span class="pt-only">Seguros</span><span class="en-only">Insurance</span></li>
+                    <li><span class="pt-only">Empréstimos</span><span class="en-only">Loans</span></li>
+                    <li><span class="pt-only">Open Finance</span><span class="en-only">Open Finance</span></li>
+                    <li><span class="pt-only">Compliance regulatório</span><span class="en-only">Regulatory Compliance</span></li>
+                    <li><span class="pt-only">Onboarding de clientes</span><span class="en-only">Customer Onboarding</span></li>
+                    <li><span class="pt-only">Emissão de cartões</span><span class="en-only">Card Issuance</span></li>
+                    <li><span class="pt-only">Sustentabilidade (ESG)</span><span class="en-only">Sustainability (ESG)</span></li>
                 </ul>
             </div>
         </div>
@@ -2269,10 +2282,12 @@
     <section class="presence" data-aos="fade-up">
         <h2 class="pt-only">Presença Global</h2>
         <h2 class="en-only">Global Presence</h2>
+        <p class="presence-text pt-only">Atuei de forma remota em projetos de melhoria e troca de boas práticas com times de 8 países.</p>
+        <p class="presence-text en-only">I worked remotely on improvement projects and best-practice exchange with teams in 8 countries.</p>
 
         <div class="countries-grid">
             <div class="country-card" data-aos="fade-up"><img src="assets/flags/brazil.png" class="country-flag" alt="Brazil"><div class="country-name pt-only">Brasil</div><div class="country-name en-only">Brazil</div></div>
-            <div class="country-card" data-aos="fade-up" data-aos-delay="50"><img src="assets/flags/usa.png" class="country-flag" alt="USA"><div class="country-name pt-only">USA</div><div class="country-name en-only">USA</div></div>
+            <div class="country-card" data-aos="fade-up" data-aos-delay="50"><img src="assets/flags/usa.png" class="country-flag" alt="USA"><div class="country-name pt-only">EUA</div><div class="country-name en-only">USA</div></div>
             <div class="country-card" data-aos="fade-up" data-aos-delay="100"><img src="assets/flags/canada.png" class="country-flag" alt="Canada"><div class="country-name pt-only">Canadá</div><div class="country-name en-only">Canada</div></div>
             <div class="country-card" data-aos="fade-up" data-aos-delay="150"><img src="assets/flags/mexico.png" class="country-flag" alt="Mexico"><div class="country-name pt-only">México</div><div class="country-name en-only">Mexico</div></div>
             <div class="country-card" data-aos="fade-up" data-aos-delay="200"><img src="assets/flags/chile.png" class="country-flag" alt="Chile"><div class="country-name pt-only">Chile</div><div class="country-name en-only">Chile</div></div>
@@ -2296,19 +2311,19 @@
                         <span class="xp-dot xp-green"></span>
                         <span class="xp-pill xp-green">2024–2026</span>
                         <h4>Senior Product Manager – Financial Products</h4>
-                        <ul><li class="pt-only">Liderança estratégica de portfólio financeiro</li><li class="en-only">Strategic leadership of financial portfolio</li><li class="pt-only">Governança multifuncional (8+ times)</li><li class="en-only">Multifunctional governance (8+ teams)</li></ul>
+                        <ul><li class="pt-only">Liderei a migração do sistema de processamento de cartões e o lançamento de um novo cartão de crédito, <strong>principal projeto da companhia</strong></li><li class="en-only">Led the card processing system migration and the launch of a new credit card, <strong>the company's flagship project</strong></li><li class="pt-only">Estratégia de <strong>5 produtos financeiros</strong>: cartão de crédito, private label, seguros, empréstimos e Open Finance, para uma base de 20M+ clientes</li><li class="en-only">Strategy for <strong>5 financial products</strong>: credit card, private label, insurance, loans and Open Finance, for a 20M+ customer base</li></ul>
                     </div>
                     <div class="xp-role">
                         <span class="xp-dot xp-blue"></span>
                         <span class="xp-pill xp-blue">2021–2024</span>
                         <h4>Product Manager – Credit Card &amp; Billing Statements</h4>
-                        <ul><li class="pt-only">3 projetos de transformação digital</li><li class="en-only">3 digital transformation projects</li><li class="pt-only">Melhoria de processos e redução de custos</li><li class="en-only">Process improvement and cost reduction</li></ul>
+                        <ul><li class="pt-only"><strong>10+ projetos de transformação digital</strong>, com 3 grandes destaques: Cartão Instantâneo, Fatura 100% Digital e Ecocard</li><li class="en-only"><strong>10+ digital transformation projects</strong>, with 3 major highlights: Instant Card, 100% Digital Invoice and Sustainable Card</li></ul>
                     </div>
                     <div class="xp-role">
                         <span class="xp-dot xp-tan"></span>
                         <span class="xp-pill xp-tan">2018–2021</span>
                         <h4>Product Owner – Financial Product Operations</h4>
-                        <ul><li class="pt-only">Gestão de fornecedores</li><li class="en-only">Supplier management</li><li class="pt-only">Melhoria de processos e controles</li><li class="en-only">Process improvement and controls</li></ul>
+                        <ul><li class="pt-only">Gestão de fornecedores</li><li class="en-only">Supplier management</li><li class="pt-only">Mapeamento e melhoria de processos e controles, incluindo requisitos de PLD/FT e LGPD</li><li class="en-only">Process mapping, improvement and controls, including AML/CFT and LGPD requirements</li></ul>
                     </div>
                 </div>
             </article>
@@ -2317,14 +2332,14 @@
                 <div class="xp-badge"><img src="assets/logos/bradesco.png" alt="Bradesco"></div>
                 <h3 class="xp-company">Banco Bradesco • <span class="xp-pill xp-green">2015–2018</span></h3>
                 <h4>IT Business Analyst</h4>
-                <ul><li class="pt-only">Mapeamento de requisitos</li><li class="en-only">Requirements mapping</li><li class="pt-only">Coordenação cross-functional</li><li class="en-only">Cross-functional coordination</li></ul>
+                <ul><li class="pt-only">Traduzi necessidades de negócio em requisitos e regras para sistemas de <strong>armazenamento e backup de dados</strong>, internos e externos</li><li class="en-only">Turned business needs into requirements and rules for internal and external <strong>data storage and backup</strong> systems</li><li class="pt-only">Ponte entre negócio, tecnologia e diretoria, alinhando áreas em projetos cross-functional</li><li class="en-only">Bridged business, technology and leadership, aligning teams on cross-functional projects</li></ul>
             </article>
 
             <article class="xp-card" data-aos="fade-up" data-aos-delay="240">
                 <div class="xp-badge"><img src="assets/logos/hsbc.png" alt="HSBC"></div>
                 <h3 class="xp-company">HSBC Brasil • <span class="xp-pill xp-green">2013–2015</span></h3>
                 <h4>Operations Analyst / Operations Intern</h4>
-                <ul><li class="pt-only">Melhorias e gestão em processos de cartões</li><li class="en-only">Improvements and management of card processes</li><li class="pt-only">Liderança de projeto em equipe internacional</li><li class="en-only">Project leadership in international team</li></ul>
+                <ul><li class="pt-only">Otimizei processos operacionais de <strong>cartões</strong>, com foco em eficiência e controle</li><li class="en-only">Optimized <strong>card</strong> operations processes, focused on efficiency and control</li><li class="pt-only">Criei um grupo de melhores práticas entre países</li><li class="en-only">Created a cross-country best practices group</li><li class="pt-only">Participei da migração do HSBC para o Bradesco</li><li class="en-only">Took part in the HSBC-to-Bradesco migration</li></ul>
             </article>
         </div>
     </section>
@@ -2425,15 +2440,15 @@
                 <img class="work-icon" src="assets/icons/discovery.png" alt="">
                 <h3 class="pt-only">Da Descoberta ao Resultado</h3>
                 <h3 class="en-only">From Discovery to Results</h3>
-                <p class="pt-only">Começo com profunda descoberta: entender o usuário real, mapear o problema verdadeiro. Transformo restrições em oportunidades competitivas.</p>
-                <p class="en-only">Begin with deep discovery: understand the real user, map the true problem. I transform constraints into competitive opportunities.</p>
+                <p class="pt-only">Começo com profunda descoberta: entender o usuário real e mapear o problema verdadeiro.</p>
+                <p class="en-only">I begin with deep discovery: understand the real user and map the true problem.</p>
             </div>
 
             <div class="work-item" data-aos="fade-up">
                 <img class="work-icon" src="assets/icons/deciding.png" alt="">
                 <h3 class="pt-only">Decidindo com o que Tenho</h3>
                 <h3 class="en-only">Deciding with What I Have</h3>
-                <p class="pt-only">Não espero por informação perfeita. Construo cenários e decido com convicção. Confortável com incerteza é meu normal.</p>
+                <p class="pt-only">Não espero por informação perfeita. Construo cenários e decido com convicção. Lidar com incerteza faz parte do meu dia a dia.</p>
                 <p class="en-only">I don't wait for perfect information. I build scenarios and decide with conviction. Comfortable with uncertainty is my baseline.</p>
             </div>
 
@@ -2441,7 +2456,7 @@
                 <img class="work-icon" src="assets/icons/close.png" alt="">
                 <h3 class="pt-only">Sempre Perto</h3>
                 <h3 class="en-only">Always Close By</h3>
-                <p class="pt-only">Encontram-me junto com operações, falando com clientes. Não fico em silos. Fico onde o trabalho real acontece.</p>
+                <p class="pt-only">Você me encontra junto da operação, conversando com clientes. Não fico em silos: fico onde o trabalho real acontece.</p>
                 <p class="en-only">You'll find me embedded with operations, talking to customers. I'm where the real work happens.</p>
             </div>
 
@@ -2492,8 +2507,8 @@
                 <img class="art-badge" src="assets/icons/art1.png" alt="">
                 <h3 class="art-title"><span class="pt-only">Como descoberta rigorosa salva o seu projeto</span><span class="en-only">How rigorous discovery saves your project</span></h3>
                 <button type="button" class="art-more" onclick="openArticle(this)"><span class="pt-only">Ler artigo →</span><span class="en-only">Read article →</span></button>
-                <div class="art-body pt-only" hidden><p>Quando sugeri digitalizar 100% das faturas da Renner, a resposta não foi imediata. Tinha custo, tinha sustentabilidade, tinha lógica. Mas tinha um risco: o cliente não ia pagar a fatura porque não a via? Ia cair fora do controle dele?</p><p>Tínhamos uma base menor com fatura física, mas exigia 2 gráficas, impressão, entrega. O custo era alto, mas tirar sem validar era um salto no escuro. E tem mais: todos tinham uma crença enraizada de que ia chover reclamação. Precisávamos desmistificar isso.</p><p>Não corri. Fiz um estudo de verdade:</p><ul><li>Conversa com Jurídico/Compliance: era obrigatório? (Não era)</li><li>Pesquisa com UX: por que o cliente preferia? (Conveniência)</li><li>Melhoria de canais alternativos: WhatsApp, app, loja (testamos primeiro)</li><li>Grupo teste: validamos impacto em pagamento e acionamentos (resultado: praticamente zero impacto negativo, reclamações mínimas)</li></ul><p>A descoberta rigorosa não mata a inovação. Ela a torna inevitável. Quando você tem dados, quando você validou, quando você conhece o risco real, a decisão vira certa, não aposta.</p><p>Mais de 400k clientes migrados. R$ 500k/mês economizados. Ciclo de fatura reduzido de 16 para 7 dias. Sustentabilidade alcançada.</p><p>Desconfie das certezas que ninguém validou. O pensamento enraizado ("vai chover reclamação") é o maior inimigo da inovação. E quando você estuda bem, quando você testa, quando você conhece o risco, você consegue escalar sem medo. A rigidez te dá liberdade.</p></div>
-                <div class="art-body en-only" hidden><p>When I suggested making 100% of Renner's credit card statements digital, the answer wasn't immediate. It made sense on cost, on sustainability, on logic. But there was a risk: would customers stop paying because they no longer saw the statement? Would they lose track of it?</p><p>Only a small part of the base still received paper statements, yet that required 2 printing companies, printing and delivery. The cost was high, but removing it without validation was a leap in the dark. And there was more: everyone had a deep-rooted belief that complaints would pour in. We needed to debunk that.</p><p>I didn't rush. I ran a real study:</p><ul><li>Talked to Legal/Compliance: was paper mandatory? (It wasn't)</li><li>UX research: why would customers prefer digital? (Convenience)</li><li>Improved alternative channels: WhatsApp, app, stores (we tested those first)</li><li>Test group: we validated the impact on payments and complaints (result: virtually no negative impact, minimal complaints)</li></ul><p>Rigorous discovery doesn't kill innovation. It makes it inevitable. When you have data, when you've validated, when you know the real risk, the decision becomes a sure thing, not a bet.</p><p>More than 400k customers migrated. R$500k (~US$100k) saved per month. Billing cycle cut from 16 to 7 days. Sustainability achieved.</p><p>Be wary of certainties no one has validated. Deep-rooted thinking ("complaints will pour in") is innovation's greatest enemy. And when you study well, when you test, when you know the risk, you can scale without fear. Rigor gives you freedom.</p></div>
+                <div class="art-body pt-only" hidden><p>Quando sugeri digitalizar 100% das faturas da Renner, a resposta não foi imediata. Tinha custo, tinha sustentabilidade, tinha lógica. Mas tinha um risco: o cliente não ia pagar a fatura porque não a via? Ia cair fora do controle dele?</p><p>Tínhamos uma base menor com fatura física, mas exigia 2 gráficas, impressão, entrega. O custo era alto, mas tirar sem validar era um salto no escuro. E tem mais: todos tinham uma crença enraizada de que ia chover reclamação. Precisávamos desmistificar isso.</p><p>Não corri. Fiz um estudo de verdade:</p><ul><li>Conversa com Jurídico/Compliance: era obrigatório? (Não era)</li><li>Pesquisa com UX: por que o cliente preferia? (Conveniência)</li><li>Melhoria de canais alternativos: WhatsApp, app, loja (testamos primeiro)</li><li>Grupo teste: validamos impacto em pagamento e acionamentos (resultado: praticamente zero impacto negativo, reclamações mínimas)</li></ul><p>A descoberta rigorosa não mata a inovação. Ela a torna inevitável. Quando você tem dados, quando você validou, quando você conhece o risco real, a decisão vira certa, não aposta.</p><p>400 mil clientes migrados, 100% da base em papel. R$ 500 mil/mês economizados. O prazo entre o fechamento e o vencimento da fatura caiu de 16 para 7 dias. Sustentabilidade alcançada.</p><p>Desconfie das certezas que ninguém validou. O pensamento enraizado ("vai chover reclamação") é o maior inimigo da inovação. E quando você estuda bem, quando você testa, quando você conhece o risco, você consegue escalar sem medo. A rigidez te dá liberdade.</p></div>
+                <div class="art-body en-only" hidden><p>When I suggested making 100% of Renner's credit card statements digital, the answer wasn't immediate. It made sense on cost, on sustainability, on logic. But there was a risk: would customers stop paying because they no longer saw the statement? Would they lose track of it?</p><p>Only a small part of the base still received paper statements, yet that required 2 printing companies, printing and delivery. The cost was high, but removing it without validation was a leap in the dark. And there was more: everyone had a deep-rooted belief that complaints would pour in. We needed to debunk that.</p><p>I didn't rush. I ran a real study:</p><ul><li>Talked to Legal/Compliance: was paper mandatory? (It wasn't)</li><li>UX research: why would customers prefer digital? (Convenience)</li><li>Improved alternative channels: WhatsApp, app, stores (we tested those first)</li><li>Test group: we validated the impact on payments and complaints (result: virtually no negative impact, minimal complaints)</li></ul><p>Rigorous discovery doesn't kill innovation. It makes it inevitable. When you have data, when you've validated, when you know the real risk, the decision becomes a sure thing, not a bet.</p><p>400k customers migrated, 100% of the paper base. US$100k (R$500k) saved per month. The time between statement closing and due date dropped from 16 to 7 days. Sustainability achieved.</p><p>Be wary of certainties no one has validated. Deep-rooted thinking ("complaints will pour in") is innovation's greatest enemy. And when you study well, when you test, when you know the risk, you can scale without fear. Rigor gives you freedom.</p></div>
             </article>
             <article class="art-card" data-aos="fade-up" data-aos-delay="120">
                 <img class="art-badge" src="assets/icons/art2.png" alt="">
@@ -2506,8 +2521,8 @@
                 <img class="art-badge" src="assets/icons/art3.png" alt="">
                 <h3 class="art-title"><span class="pt-only">Inovação antecipada: quando o produto não tem demanda oficial ainda</span><span class="en-only">Early innovation: when a product has no official demand yet</span></h3>
                 <button type="button" class="art-more" onclick="openArticle(this)"><span class="pt-only">Ler artigo →</span><span class="en-only">Read article →</span></button>
-                <div class="art-body pt-only" hidden><p>Você precisa de uma meta formal para inovar? Perguntei isso em uma reunião e a resposta foi silêncio.</p><p>Na época, a Renner não tinha meta de sustentabilidade. Mas o tema estava em alta e eu sabia que, quando chegasse, chegaria rápido. E mais: descobri que nenhum varejista grande tinha um ecocard. Era uma oportunidade de estar primeiro.</p><p>Conversei com as lojas que já tinham pegada sustentável e elas queriam. Pesquisei o mercado, entendi como fazer, falei com a embossadora de cartões. Não era um projeto para 2025 ou 2026. Era algo para começar agora, em praças onde fazia sentido.</p><p>Comecei em 20% das emissões nas lojas que já tinham selo sustentável. Mas aqui está o detalhe que mudou tudo: quando arquitetei o produto, deixei pronto para escalar. Parametrizei tudo. Quantidade de cartões, quais lojas, como distribuir estoque na fábrica. Era construído para mudar.</p><p>Um ano depois chegam os comitês de sustentabilidade da Renner. Chegam as metas. E aí vem a pressão: "precisamos de ecocard em 100%".</p><p>Eu só precisei ajustar um parâmetro. Igualar os estoques. Pronto. Sem desenvolvimento novo. Sem susto com fornecedor. A estrutura já existia.</p><p>Quem foi primeiro vence duas vezes: vence quando a oportunidade é discreta e você já tem validação real. E vence novamente quando a demanda explode, porque você não precisa correr.</p><p>Quem constrói para escalar desde o início não corre depois. Enquanto outros improvisam, você executa.</p></div>
-                <div class="art-body en-only" hidden><p>Do you need a formal target to innovate? I asked that in a meeting and the answer was silence.</p><p>At the time, Renner had no sustainability targets. But the topic was rising, and I knew that when it arrived, it would arrive fast. What's more: I found out that no major retailer had an eco card. It was a chance to be first.</p><p>I talked to the stores that already had a sustainability footprint, and they wanted it. I researched the market, figured out how to do it, talked to the card manufacturer. It wasn't a project for 2025 or 2026. It was something to start now, in the regions where it made sense.</p><p>I started with 20% of issuance, in stores that already had a sustainability seal. But here's the detail that changed everything: when I designed the product, I made it ready to scale. I parameterized everything. Number of cards, which stores, how to distribute inventory at the factory. It was built to change.</p><p>A year later, Renner's sustainability committees arrived. The targets arrived. And then came the pressure: "we need eco cards at 100%".</p><p>I only had to adjust one parameter. Balance the inventory. Done. No new development. No surprises with suppliers. The structure was already there.</p><p>Whoever moves first wins twice: once when the opportunity is quiet and you already have real validation. And again when demand explodes, because you don't have to rush.</p><p>If you build to scale from the start, you don't have to run later. While others improvise, you execute.</p></div>
+                <div class="art-body pt-only" hidden><p>Você precisa de uma meta formal para inovar? Perguntei isso em uma reunião e a resposta foi silêncio.</p><p>Na época, a Renner não tinha meta de sustentabilidade. Mas o tema estava em alta e eu sabia que, quando chegasse, chegaria rápido. E mais: descobri que nenhum varejista grande tinha um ecocard. Era uma oportunidade de estar primeiro.</p><p>Conversei com as lojas que já tinham pegada sustentável e elas queriam. Pesquisei o mercado, entendi como fazer, falei com a embossadora de cartões. Não era um projeto para 2025 ou 2026. Era algo para começar agora, em praças onde fazia sentido.</p><p>Comecei pequeno: 4 lojas com certificação LEED, cerca de 20% das emissões. Mas aqui está o detalhe que mudou tudo: quando arquitetei o produto, deixei pronto para escalar. Parametrizei tudo. Quantidade de cartões, quais lojas, como distribuir estoque na fábrica. Era construído para mudar.</p><p>Depois vieram os comitês de sustentabilidade da Renner, e a diretoria passou a pedir mais. Fomos expandindo etapa por etapa, até chegar a mais de 500 lojas e 100% das emissões e reemissões: cerca de 200 mil cartões por mês.</p><p>Cada expansão foi um ajuste de configuração. Sem desenvolvimento novo. Sem susto com fornecedor. A estrutura já existia. E o ganho veio junto: na fabricação, 36% menos CO₂, 50% menos energia e 75% menos água.</p><p>Quem foi primeiro vence duas vezes: vence quando a oportunidade é discreta e você já tem validação real. E vence novamente quando a demanda cresce, porque você não precisa correr.</p><p>Quem constrói para escalar desde o início não corre depois. Enquanto outros improvisam, você executa.</p></div>
+                <div class="art-body en-only" hidden><p>Do you need a formal target to innovate? I asked that in a meeting and the answer was silence.</p><p>At the time, Renner had no sustainability targets. But the topic was rising, and I knew that when it arrived, it would arrive fast. What's more: I found out that no major retailer had an eco card. It was a chance to be first.</p><p>I talked to the stores that already had a sustainability footprint, and they wanted it. I researched the market, figured out how to do it, talked to the card manufacturer. It wasn't a project for 2025 or 2026. It was something to start now, in the regions where it made sense.</p><p>I started small: 4 LEED-certified stores, about 20% of issuance. But here's the detail that changed everything: when I designed the product, I made it ready to scale. I parameterized everything. Number of cards, which stores, how to distribute inventory at the factory. It was built to change.</p><p>Then Renner's sustainability committees arrived, and leadership started asking for more. We expanded stage by stage, until we reached 500+ stores and 100% of new and reissued cards: about 200k cards a month.</p><p>Each expansion was a configuration change. No new development. No surprises with suppliers. The structure was already there. And the gains came with it: in manufacturing, 36% less CO₂, 50% less energy and 75% less water.</p><p>Whoever moves first wins twice: once when the opportunity is quiet and you already have real validation. And again when demand grows, because you don't have to rush.</p><p>If you build to scale from the start, you don't have to run later. While others improvise, you execute.</p></div>
             </article>
             <article class="art-card" data-aos="fade-up" data-aos-delay="120">
                 <img class="art-badge" src="assets/icons/art4.png" alt="">
